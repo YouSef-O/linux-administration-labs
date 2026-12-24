@@ -1,3 +1,5 @@
+Current URL: https://raw.githubusercontent.com/YouSef-O/linux-administration-labs/main/README.md
+
 # Linux Administration Labs (Kali Linux)
 
 Hands-on Linux administration practice from the Linux Administration course in my SOC training program at IT Gate Academy, plus my own follow-up practice. Everything here was run on a Kali Linux virtual machine as the unprivileged user `kali`, never as root.
@@ -29,6 +31,19 @@ These were real errors during the lab, and understanding them was most of the va
 
 - Kali Linux VM, working as user `kali` (non-root, so `sudo` where a task needed it)
 - Only the terminal and the file manager; no GUI tools for the tasks themselves
+
+## Files in this repository
+
+### PDF walkthroughs (`pdf/`)
+
+- [Linux Lab 01 - file and directory management (13 pages)](pdf/Linux-Lab-01-Directory-Lab-Yousef-Mohamed.pdf) - one page per task: the task text, the commands I ran, and the screenshot for each step.
+- [Linux Admin 1 - Labs 1, 2, 4 and 5 (22 pages)](pdf/Linux-Admin-1-Labs-1-2-4-5-Yousef-Mohamed-Abdelhamid-no-prompt.pdf) - all four labs in one file, each step with its commands and a short note.
+- [Linux Admin 1 - Labs 1, 2, 4 and 5, Arabic version (30 pages)](pdf/Linux-Admin-1-Labs-1-2-4-5-Yousef-Mohamed-Abdelhamid-arabic.pdf) - the same four labs with the task text in Arabic.
+
+### Lab source files (`lab-files/`)
+
+- [Linux_Admin_1_Day4.zip](lab-files/Linux_Admin_1_Day4.zip) - the Day 4 lab text (`Lab4.txt`: users, groups and password policy) and the reference sheet image.
+- [Linux_Admin_1_Day5.zip](lab-files/Linux_Admin_1_Day5.zip) - the Day 5 lab text (`Lab5.txt`: directory ownership and permissions) and the reference image.
 
 ## Next
 
